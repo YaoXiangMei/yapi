@@ -1,0 +1,19 @@
+{
+  "mcpServers": {
+    "yapi": {
+      "command": "node",
+      "args": ["d:/project/yapi/yapi-mcp/index.js"],
+      "env": {
+        "YAPI_BASE_URL": "http://your-yapi-server",
+        "YAPI_P1_NAME": "project-a",
+        "YAPI_P1_TOKEN": "your-project-a-token",
+        "YAPI_P1_ID": "123",
+        "YAPI_P2_NAME": "project-b",
+        "YAPI_P2_BASE_URL": "http://another-yapi-server",
+        "YAPI_P2_TOKEN": "your-project-b-token",
+        "YAPI_P2_ID": "456",
+        "YAPI_DEFAULT_PROJECT": "project-a"
+      }
+    }
+  }
+}
